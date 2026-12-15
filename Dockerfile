@@ -3,7 +3,7 @@ FROM alpine:3.25.0
 ARG TARGETARCH
 
 ARG NODE_VERSION="26.15.0"
-ARG BW_CLI_VERSION="2026.11.1"
+ARG BW_CLI_VERSION="2026.11.2"
 ARG DOWNLOAD_BASE_URL="https://unofficial-builds.nodejs.org/download/release"
 
 
